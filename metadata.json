@@ -1,0 +1,5 @@
+{
+  "name": "GeoMatch Imóveis",
+  "description": "MVP de um aplicativo de imóveis com interface de swipe e geolocalização.",
+  "requestFramePermissions": ["geolocation"]
+}
